@@ -11,6 +11,6 @@ Początkowo był tworzony wyłącznie przez Marcina Grabkowskiego, zaś końcem 
 Dokumentacja gry:
 
 28.01.2017 r.:
-- edycja zakładki OPCJE
+Edycja zakładki OPCJE
 * dodanie opcji zmiany hasła, adresu e-mail oraz hasła
 * pierwszy etap przenoszenia gry głównie na JSON
